@@ -1,0 +1,31 @@
+STUDENT PERFORMANCE REPORT
+=======================================================
+
+Roll Number: 1
+Student Name: sudha
+Marks: 98
+Grade: A
+-----------------------------------
+Roll Number: 2
+Student Name: priya
+Marks: 95
+Grade: A
+-----------------------------------
+Roll Number: 3
+Student Name: divya
+Marks: 92
+Grade: A
+-----------------------------------
+Roll Number: 4
+Student Name: anu
+Marks: 89
+Grade: B
+-----------------------------------
+Roll Number: 5
+Student Name: sneha
+Marks: 85
+Grade: B
+-----------------------------------
+
+Total Students: 5
+Class Average: 91.80
